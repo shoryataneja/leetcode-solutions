@@ -7,14 +7,17 @@ class Solution(object):
         """
         g.sort()
         s.sort()
-        n = len(g) #length of greed factor array 
-        m = len(s) #lenght of cookie size array
-        l = 0 #pointer for cookie
-        r = 0 #pointer for greed
 
-        while (l < m and r < n):
-            if g[r] <= s[l]:
-                r += 1 
-            l += 1 
-        return r
-        
+        l = 0 
+        r = 0
+
+        n = len(g)
+        m = len(s)
+
+        while l < n and r < m:
+            if s[r] >= g[l]:
+                l += 1
+
+            r += 1
+
+        return l
