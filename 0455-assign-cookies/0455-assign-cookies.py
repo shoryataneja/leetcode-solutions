@@ -8,16 +8,14 @@ class Solution(object):
         g.sort()
         s.sort()
 
-        l = 0 
-        r = 0
-
         n = len(g)
         m = len(s)
 
+        l = 0 
+        r = 0 
+
         while l < n and r < m:
-            if s[r] >= g[l]:
-                l += 1
-
-            r += 1
-
+            if g[l] <= s[r]:
+                l += 1 
+            r += 1 
         return l
