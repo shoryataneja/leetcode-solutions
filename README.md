@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/shoryataneja/leetcode-solutions/tree/master/0055-jump-game) |
 | [0349-intersection-of-two-arrays](https://github.com/shoryataneja/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/shoryataneja/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/shoryataneja/leetcode-solutions/tree/master/0605-can-place-flowers) |
@@ -114,12 +115,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/shoryataneja/leetcode-solutions/tree/master/0055-jump-game) |
 | [0397-integer-replacement](https://github.com/shoryataneja/leetcode-solutions/tree/master/0397-integer-replacement) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/shoryataneja/leetcode-solutions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/shoryataneja/leetcode-solutions/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/shoryataneja/leetcode-solutions/tree/master/0055-jump-game) |
 | [0397-integer-replacement](https://github.com/shoryataneja/leetcode-solutions/tree/master/0397-integer-replacement) |
 | [0455-assign-cookies](https://github.com/shoryataneja/leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/shoryataneja/leetcode-solutions/tree/master/0605-can-place-flowers) |
