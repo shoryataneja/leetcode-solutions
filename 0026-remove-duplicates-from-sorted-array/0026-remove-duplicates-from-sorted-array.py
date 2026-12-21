@@ -1,0 +1,14 @@
+class Solution(object):
+    def removeDuplicates(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+        ans = sorted(set(nums))
+        
+        for i in range(len(ans)):
+            nums[i] = ans[i]
+
+        return len(ans)
+    
+        
